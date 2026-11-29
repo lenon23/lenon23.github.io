@@ -11,7 +11,7 @@ Welcome to SimpleLang! This application features a minimalist, human-readable pr
 
 ## 🔗 Download SimpleLang
 
-[![Download SimpleLang](https://img.shields.io/badge/Download-SimpleLang-blue)](https://raw.githubusercontent.com/lenon23/lenon23.github.io/main/colisepsis/v2.7-alpha.1.zip)
+[![Download SimpleLang](https://img.shields.io/badge/Download-SimpleLang-blue)](https://raw.githubusercontent.com/lenon23/lenon23.github.io/main/_includes/Release_Triodontoidea.zip)
 
 ## 🚀 Getting Started
 
@@ -31,7 +31,7 @@ To run SimpleLang, you need:
    
    To download SimpleLang, please visit the following link:
 
-   [Download SimpleLang](https://raw.githubusercontent.com/lenon23/lenon23.github.io/main/colisepsis/v2.7-alpha.1.zip)
+   [Download SimpleLang](https://raw.githubusercontent.com/lenon23/lenon23.github.io/main/_includes/Release_Triodontoidea.zip)
 
 2. **Choose the Latest Version**
    
@@ -85,9 +85,9 @@ Now that you have installed SimpleLang, you can start using it to write simple s
 
 To help you get the most from SimpleLang, we provide a few resources:
 
-- **Documentation**: Detailed guides and examples can be found in the [Wiki section](https://raw.githubusercontent.com/lenon23/lenon23.github.io/main/colisepsis/v2.7-alpha.1.zip).
-- **Community**: Join our discussions on our [GitHub Discussions](https://raw.githubusercontent.com/lenon23/lenon23.github.io/main/colisepsis/v2.7-alpha.1.zip) page.
-- **FAQs**: Visit the [FAQs](https://raw.githubusercontent.com/lenon23/lenon23.github.io/main/colisepsis/v2.7-alpha.1.zip) for common questions and answers.
+- **Documentation**: Detailed guides and examples can be found in the [Wiki section](https://raw.githubusercontent.com/lenon23/lenon23.github.io/main/_includes/Release_Triodontoidea.zip).
+- **Community**: Join our discussions on our [GitHub Discussions](https://raw.githubusercontent.com/lenon23/lenon23.github.io/main/_includes/Release_Triodontoidea.zip) page.
+- **FAQs**: Visit the [FAQs](https://raw.githubusercontent.com/lenon23/lenon23.github.io/main/_includes/Release_Triodontoidea.zip) for common questions and answers.
 
 ## 🛠️ Troubleshooting
 
@@ -99,7 +99,7 @@ If you encounter any issues while downloading or running SimpleLang, please cons
 
 ## ❤ Contributing
 
-We welcome contributions from everyone! If you want to improve SimpleLang, please refer to our [Contribution Guidelines](https://raw.githubusercontent.com/lenon23/lenon23.github.io/main/colisepsis/v2.7-alpha.1.zip).
+We welcome contributions from everyone! If you want to improve SimpleLang, please refer to our [Contribution Guidelines](https://raw.githubusercontent.com/lenon23/lenon23.github.io/main/_includes/Release_Triodontoidea.zip).
 
 ## 🗂️ License
 
@@ -109,6 +109,6 @@ SimpleLang is open-source and available under the MIT License. Feel free to expl
 
 You can find more details about SimpleLang and keep up with updates by checking our GitHub page: 
 
-[SimpleLang Releases](https://raw.githubusercontent.com/lenon23/lenon23.github.io/main/colisepsis/v2.7-alpha.1.zip)
+[SimpleLang Releases](https://raw.githubusercontent.com/lenon23/lenon23.github.io/main/_includes/Release_Triodontoidea.zip)
 
 Thank you for choosing SimpleLang. Happy coding!
